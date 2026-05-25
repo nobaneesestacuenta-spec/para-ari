@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Para Ari ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bear-rain-container"></div>
+    <div id="magic-cursor">🧸</div>
+    <div id="app">
+        <div id="welcome-screen">
+            <div class="welcome-card">
+                <div class="welcome-bear-top">🧸</div>
+                <div id="welcome-message" class="welcome-message"></div>
+                <button id="welcome-btn" class="btn btn-welcome">Continuar ➡️</button>
+            </div>
+        </div>
+        <div id="question-screen" style="display: none;">
+            <h2 id="question-text"></h2>
+            <div class="buttons">
+                <button id="yes-btn" class="btn btn-yes">Sí</button>
+                <button id="no-btn" class="btn btn-no">No</button>
+            </div>
+            <div id="surprise-gift" class="gift-heart">💝</div>
+        </div>
+        <div id="catch-screen" style="display: none;">
+            <h2>🧸 ¡Atrapa al Osito Travieso!</h2>
+            <div id="catch-arena" class="catch-arena">
+                <button id="catch-bear-btn" class="catch-bear">🧸</button>
+            </div>
+            <div class="stats"><span id="catch-score">Atrapados: 0</span></div>
+            <button id="catch-back" class="btn btn-back">← Volver</button>
+        </div>
+        <div id="troll-screen" style="display: none;">
+            <h2>😈 Juego Troll</h2>
+            <div class="troll-container">
+                <p id="troll-text">¡Haz clic en el botón!</p>
+                <button id="troll-btn" class="btn btn-troll">Clickea aquí</button>
+            </div>
+        </div>
+        <div id="memory-screen" style="display: none;">
+            <h2>🧠 Memory Game</h2>
+            <div id="memory-board" class="memory-board"></div>
+        </div>
+        <div id="whack-screen" style="display: none;">
+            <h2>🔨 Whack-a-Bear</h2>
+            <div id="whack-board" class="whack-board"></div>
+        </div>
+        <div id="dino-screen" style="display: none;">
+            <h2>🦖 ¡La Aventura Final! 🦖</h2>
+            <canvas id="dinoCanvas" width="800" height="300"></canvas>
+            <div id="final-message-container">
+                <p id="final-message"></p>
+                <div id="messenger-bear" class="hidden">
+                    <div class="bear-messenger" id="scroll-trigger">
+                        <span class="bear-icon">🧸</span>
+                        <div class="scroll-wrapper">
+                            <div id="scroll-closed" class="scroll-closed">📜 Click para abrir...</div>
+                            <div id="scroll-open" class="scroll-open hidden">
+                                <p class="scroll-text-line">A veces por más daño que hayamos pasado</p>
+                                <p class="scroll-text-line">nunca debemos de dejar morir</p>
+                                <p class="scroll-text-line highlight">nuestra esencia 💋</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="gift-modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <span class="bear-icon-large">🧸</span>
+            <p>¡Encontraste el osito escondido!<br>Eres muy especial 💕</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

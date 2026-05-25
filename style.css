@@ -1,0 +1,33 @@
+body { background: #0d1117; color: #e6edf3; font-family: 'Courier New', monospace; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; padding: 20px; box-sizing: border-box; overflow-x: hidden; }
+#app { background: #161b22; border: 1px solid #30363d; border-radius: 20px; padding: 40px 30px; max-width: 900px; width: 100%; text-align: center; box-shadow: 0 0 30px rgba(0, 255, 255, 0.15); position: relative; z-index: 1; }
+#welcome-screen { display: flex; justify-content: center; align-items: center; min-height: 60vh; position: relative; z-index: 100; }
+.welcome-card { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); border: 2px solid rgba(255, 100, 150, 0.4); border-radius: 24px; padding: 50px 40px; max-width: 480px; width: 100%; text-align: center; position: relative; z-index: 101; }
+#welcome-message { min-height: 120px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 10px; margin: 20px 0; pointer-events: none; }
+.welcome-msg-text { font-size: 1.2em; font-weight: bold; }
+.ari-name { color: #ff6b9d; text-shadow: 0 0 20px rgba(255, 107, 157, 0.8); }
+.welcome-msg-icon { font-size: 2.5em; }
+.btn-welcome { background: linear-gradient(135deg, #ff6b9d, #c44569); color: white; padding: 16px 45px; border: none; border-radius: 50px; cursor: pointer; font-weight: bold; position: relative; z-index: 9999 !important; }
+.btn { font-family: 'Courier New', monospace; font-size: 1.2em; font-weight: bold; padding: 15px 35px; border: none; border-radius: 50px; cursor: pointer; transition: all 0.2s; text-transform: uppercase; position: relative; z-index: 5; }
+.btn-yes { background: #238636; color: white; }
+.btn-no { background: #da3633; color: white; }
+.btn-back { background: #1f6feb; color: white; margin-top: 20px; }
+.catch-arena { position: relative; width: 100%; height: 280px; background: #1a1a2e; border-radius: 16px; margin: 15px auto; overflow: hidden; }
+.catch-bear { position: absolute; background: transparent; border: none; font-size: 2.8em; cursor: pointer; z-index: 10; }
+.memory-board { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin: 20px auto; max-width: 400px; }
+.memory-card { width: 80px; height: 80px; background: #1f6feb; border-radius: 8px; display: flex; justify-content: center; align-items: center; font-size: 2em; cursor: pointer; }
+.memory-card.flipped { background: #161b22; border: 1px solid #7ee787; }
+.whack-board { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; max-width: 360px; margin: 20px auto; }
+.whack-hole { width: 100px; height: 100px; background: #1a1a2e; border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; position: relative; overflow: hidden; }
+.whack-bear { font-size: 2.5em; opacity: 0; transform: translateY(100%); transition: all 0.2s; pointer-events: none; }
+.whack-hole.active .whack-bear { opacity: 1; transform: translateY(0); }
+#dinoCanvas { border: 2px solid #30363d; border-radius: 12px; background: #f0f0f0; display: block; margin: 20px auto; max-width: 100%; }
+.bear-messenger { display: flex; align-items: center; background: #3d2b1a; border: 2px solid #d4a373; border-radius: 18px; padding: 18px; cursor: pointer; gap: 15px; }
+.scroll-open { background: #fff7e0; border: 2px solid #d4a373; border-radius: 10px; padding: 16px; color: #5c3d11; }
+.scroll-text-line { opacity: 0; transform: translateX(-10px); transition: all 0.5s; }
+.line-visible { opacity: 1 !important; transform: translateX(0) !important; }
+.bear-rain-container { position: fixed; top: 0; left: 0; width: 100%; height: 100%; pointer-events: none; z-index: 0; }
+.bear-rain { position: absolute; animation: fall linear infinite; opacity: 0.5; }
+@keyframes fall { from { transform: translateY(-10vh); } to { transform: translateY(110vh); } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.hidden { display: none !important; }
+@media (max-width: 768px) { .memory-board { grid-template-columns: repeat(3, 1fr); } .memory-card { width: 60px; height: 60px; } }
